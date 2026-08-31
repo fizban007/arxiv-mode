@@ -29,6 +29,16 @@ Press `e` to download pdf and add a bibtex entry with a link to the actual pdf f
 
 All available commands are listed in a hydra help menu accessable by `?` whenever you are in the article list.
 
+## Viewing a PDF without downloading
+
+If you want to read a PDF before downloading it, load the optional `arxiv-view-pdf` helper after `arxiv-mode`:
+
+````lisp
+(require 'arxiv-view-pdf)
+````
+
+Then press `v` in the article list to open the PDF URL in a web browser without saving it.
+
 ## Installation
 
 arxiv-mode is available on MELPA.
